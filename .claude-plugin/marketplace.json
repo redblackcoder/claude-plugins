@@ -11,6 +11,18 @@
       "description": "Maintain a single-repo learning wiki with source-backed problems, concepts and reading notes",
       "version": "2.0.0",
       "source": "./wiki-skills"
+    },
+    {
+      "name": "socratic-tutor",
+      "description": "Jane Street's Socratic tutor skill: diagnostic placement, skill map, spaced review and final assessment (referenced from janestreet/agent_skills)",
+      "source": {
+        "source": "github",
+        "repo": "janestreet/agent_skills"
+      },
+      "strict": false,
+      "skills": [
+        "./socratic-tutor"
+      ]
     }
   ]
 }

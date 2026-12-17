@@ -22,3 +22,11 @@ LLM Wiki management — maintain single-repo study wikis with local sources.
 - `/wiki-skills:bootstrap-wiki` — Create a new LLM Wiki topic with full scaffolding
 - `/wiki-skills:extract` — Explore a source and optionally save a cited reading note
 - `/wiki-skills:update-wiki` — Update problems, concepts and catalogs directly from evidence
+
+### socratic-tutor
+
+Jane Street's [Socratic tutor skill](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor). Referenced from the upstream repo at install time, not copied here.
+
+```
+/plugin install socratic-tutor
+```
