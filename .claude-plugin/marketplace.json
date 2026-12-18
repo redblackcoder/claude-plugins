@@ -13,6 +13,12 @@
       "source": "./wiki-skills"
     },
     {
+      "name": "explain",
+      "description": "Concise, plain, mechanism-first explanations for code, tasks and investigations",
+      "version": "1.0.0",
+      "source": "./explain"
+    },
+    {
       "name": "socratic-tutor",
       "description": "Jane Street's Socratic tutor skill: diagnostic placement, skill map, spaced review and final assessment (referenced from janestreet/agent_skills)",
       "source": {
